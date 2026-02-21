@@ -1,0 +1,1 @@
+{"baseColor":"neutral","cssVariables":true,"style":"default","tsx":true,"tailwind":{"baseColor":"slate","config":"tailwind.config.ts","css":"src/app/globals.css","prefix":""},"rsc":true,"aliases":{"components":"@/components","utils":"@/lib/utils"}}

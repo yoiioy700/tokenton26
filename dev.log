@@ -1,0 +1,290 @@
+
+> tokenton26@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+   ▲ Next.js 15.1.7
+   - Local:        http://localhost:3002
+   - Network:      http://161.97.95.86:3002
+   - Environments: .env.local
+
+ ✓ Starting...
+ �   Reload env: .env.local
+ ○ Compiling / ...
+ ✓ Compiled / in 8.8s (1043 modules)
+ ⨯ ./node_modules/next/dist/lib/metadata/metadata-boundary.js
+Error: ENOENT: no such file or directory, open '/root/.openclaw/workspace/tokenton26/node_modules/next/dist/lib/metadata/metadata-boundary.js'
+
+Import trace for requested module:
+./node_modules/next/dist/lib/metadata/metadata-boundary.js
+ ⨯ ./node_modules/next/dist/lib/metadata/metadata-boundary.js
+Error: E ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/app-next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/app-next-dev.js
+ ○ Compiling / ...
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/app-next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ GET / 500 in 3512ms
+ GET / 500 in 125ms
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError ⨯ ./node_modules/next/dist/lib/metadata/metadata-boundary.js
+Error: ENOENT: no such file or directory, open '/root/.openclaw/workspace/tokenton26/node_modules/next/dist/lib/metadata/metadata-bou ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve  ○ Compiling / ...
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/app-next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (read ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz_' -> '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz'
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz_' -> '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz'
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+e-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ ./components/trading-dashboard.tsx
+Module not found: Can't resolve 'react-server-dom-webpack/server.edge'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./app/page.tsx
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ POST / 500 in 1472ms
+ POST / 500 in 67ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ POST / 500 in 410ms
+ POST / 500 in 82ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ GET /config.js 500 in 192ms
+ GET /config.js 500 in 90ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ POST / 500 in 417ms
+ POST / 500 in 69ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ GET /.cursorrules 500 in 257ms
+ GET /.cursorrules 500 in 92ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ POST / 500 in 386ms
+ POST / 500 in 77ms
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+[TypeError: Cannot read properties of undefined (reading 'deploymentId')]
+ GET /.aider.chat.history.md 500 in 252ms
+ GET /.aider.chat.history.md 500 in 98ms
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz_' -> '/root/.openclaw/workspace/tokenton26/.next/cache/webpack/client-development/0.pack.gz'
+ ⨯ ./node_modules/next/dist/lib/require-instrumentation-client.js:11:1
+Module not found: Can't resolve 'private-next-instrumentation-client'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./node_modules/next/dist/client/page-bootstrap.js
+./node_modules/next/dist/client/next-dev.js
